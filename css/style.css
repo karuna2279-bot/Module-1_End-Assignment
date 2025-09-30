@@ -1,0 +1,174 @@
+* {
+background-color: rgb(9, 14, 14); 
+font-size: 16px; 
+margin: 0px;
+}
+
+header{
+/* border-bottom: 2px solid black; */
+padding: 0;
+}
+/* google font */
+
+.font-effect-outline{
+background-color: rgb(2, 15, 15);
+text-align: center;
+padding-bottom: 10px;
+padding-top: 10px;
+font-family: "Trirong", serif;
+font-size: calc(80% -20pxvw);
+font-weight: bold;
+color:rgb(175, 37, 67);
+position:relative;
+/* bottom: 600px; */
+/* text-shadow: 2px 3px  4px; */
+} 
+
+.h-line{
+border:2px solid white; 
+
+}
+
+.sk-marque{
+/* width:25%; */
+height: 150px;
+margin-right: 4px;
+align-content: center;
+background-color: rgb(233, 148, 148);
+border-radius: 10px;
+overflow: hidden;
+background-image: linear-gradient(
+    220deg,
+    rgb(0 249 255 / 100%) 65%,
+    rgb(51 56 57 / 100%) 96%
+  );
+  
+}
+
+.sk-marque p.marq {
+ width: 25%;
+  display:inline-block; 
+  /* color: white; */
+  background-color:transparent;
+  animation-duration: 3s;
+  animation-name: slide-in;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  
+}
+@keyframes slide-in {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+} 
+
+/* .hcard{
+    height:100%;
+} */
+
+/* footer - contact form*/
+
+form{
+  margin-left: 10px;
+  margin-right: 10px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+fieldset{
+padding-left: 20px;
+padding-right: 15px;
+padding-bottom: 10px;
+/* margin-right: 5px; */
+border: 2px solid brown;
+ border-radius: 10px;
+ 
+}
+
+legend{
+font-family:Arial, Helvetica, sans-serif;
+padding-right: 10px;
+font-size: 1em;
+font-weight: bold;
+margin-bottom: 25px;
+color:rgb(201, 38, 60);
+border: 2px solid brown;
+border-radius: 0px 0px 5px 5px;
+text-align:center
+}
+
+label{
+/* width: 300px; */
+font-family:Arial, Helvetica, sans-serif;
+font-size: 1em;
+color: rgb(201, 38, 60);
+font-weight: bold;
+} 
+
+ 
+ input[type="text"]{
+  font-size: 1em;
+  margin-top: 15px;
+  width: 330px;
+  height: 50px;
+  color:white; 
+}
+
+ input[type="email"]{
+ font-size: 1em;
+  margin-top: 15px;
+  width: 330px;
+  height: 50px;
+  color:white; 
+}
+
+
+ input[type="reset"] {
+  width: 75px;
+  padding: 5px;
+  background-color:  rgb(211, 106, 127);
+  text-align: center;
+  font-weight: bold;
+  border-radius: 15px;
+  font-size: 1em;
+  height:fit-content;
+}
+
+button {
+  width: 75px;
+  padding: 5px;
+  background-color:  rgb(211, 106, 127);
+  text-align: center;
+  font-weight: bold;
+  border-radius: 15px;
+  font-size: 1em;
+  height:fit-content;
+}
+input[type="reset"]:hover, button:hover {
+background-color:black; 
+color: white
+}
+
+#message{
+margin-top: 20px;
+width: 330px;
+font-size: 1em;
+color:white;
+}
+
+.copy {
+text-align: center;
+font-size: 16px;
+}
+
+.submit{
+  font-size:30px;
+}
+
+.home{
+  margin-right: 5px;
+}
+
