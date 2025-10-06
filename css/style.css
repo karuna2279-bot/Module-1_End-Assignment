@@ -166,9 +166,20 @@ font-size: 16px;
 
 .submit{
   font-size:30px;
+  color: green;
 }
 
 .home{
   margin-right: 5px;
+}
+
+.myprogress{
+margin-left: 70px;
+
+}
+
+iframe.pdf{
+
+  width: 100%;
 }
 
